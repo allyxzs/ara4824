@@ -1,0 +1,33 @@
+{
+ "n": 4824,
+ "name": "Textile Dyeing Curator",
+ "function": "textile dyeing curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#2a9d8f",
+ "layout": "rail",
+ "port": 48240,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (dye baths)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 h64 l-8 52 H36 Z\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 62 q16 -10 32 0 q16 10 32 0\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"5\"/><circle cx=\"48\" cy=\"32\" r=\"5\" fill=\"#2a9d8f\"/><circle cx=\"70\" cy=\"24\" r=\"4\" fill=\"#2a9d8f\"/></svg>"
+}
